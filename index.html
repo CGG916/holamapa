@@ -68,9 +68,10 @@ fetch('alcaldias.geojson')
 var overlayMaps= {
     "Alcaldías CDMX": alcaldiasLayer
 };
-L.control.layer(null, overlayMaps).addTo(map);
+L.control.layers(null, overlayMaps).addTo(map);
 </script>
 
 </body>
 </html>
+
 
