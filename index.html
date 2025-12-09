@@ -42,6 +42,26 @@ L.marker([19.4323, -99.1332]).addTo(map)
 L.marker([19.3467, -99.1617]).addTo(map)
 .bindPopup('Coyoacán');
 
+//Tercer marcador:Del Valle Norte
+L.marker([19.393802315239697, -99.16498801581066]).addTo(map)
+.bindPopup('Del Valle Norte');
+
+//Cuarto marcador:Doctores
+L.marker([19.41843227913321, -99.14611708629688]).addTo(map)
+.bindPopup('Doctores');
+
+//Quinto marcador:Centro
+L.marker([19.430337570228925, -99.1368312925240619, -99.14611708629688]).addTo(map)
+.bindPopup('Centro');
+
+//Sexto marcador:Tepito
+L.marker([19.446148763708194, -99.1292922895055]).addTo(map)
+.bindPopup('Tepito');
+
+//Sexto marcador:agrícola Pantitlán
+L.marker([19.410210479239165, -99.06626524869372]).addTo(map)
+.bindPopup('Agrícola Pantitlán');
+
 //Define la capa vacía para las alcaldías
 var alcaldiasLayer = L.geoJSON(null, {
     style: {
@@ -73,6 +93,7 @@ L.control.layers(null, overlayMaps).addTo(map);
 
 </body>
 </html>
+
 
 
 
